@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://weekendyohaku.github.io/weekend-yohaku/sitemap.xml
