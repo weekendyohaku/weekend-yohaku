@@ -144,3 +144,33 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit}
   #detail-content .feedback-box .feedback-actions{flex-direction:row;}
   #detail-content .feedback-box .feedback-button{width:auto;flex:1;padding:9px 7px;font-size:.8rem;}
 }
+
+
+/* v11: center feedback actions for balanced alignment */
+.feedback-box .feedback-actions{
+  justify-content:center;
+  align-items:center;
+  width:100%;
+}
+.feedback-box .feedback-button{
+  flex:0 1 205px;
+  min-width:180px;
+  text-align:center;
+}
+#detail-content .feedback-box .feedback-actions{
+  justify-content:center;
+}
+#detail-content .feedback-box .feedback-button{
+  flex:0 1 205px;
+}
+@media(max-width:600px){
+  .feedback-box .feedback-actions{
+    flex-direction:row;
+    justify-content:center;
+  }
+  .feedback-box .feedback-button{
+    flex:1 1 42%;
+    min-width:0;
+    max-width:240px;
+  }
+}
