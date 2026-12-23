@@ -174,3 +174,8 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit}
     max-width:240px;
   }
 }
+
+/* v12 article references */
+.article-references ul{padding-left:1.25rem}
+.article-references li{margin:.45rem 0}
+.article-references a{color:#315f80;text-decoration:underline;text-underline-offset:3px}
