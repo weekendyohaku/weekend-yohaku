@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="東京の無料スポット・博物館・資料館・文化施設を探せる検索サイト。">
+  <title>週末の余白｜東京の無料スポットを探す</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">余</span><span><strong>週末の余白</strong><small>WEEKEND YOHaku</small></span></a>
+    <nav><a href="#search">スポットを探す</a><a href="#about">このサイトについて</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TOKYO FREE SPOT GUIDE</p>
+      <h1>お金をかけなくても、<br>暮らしはもっと面白くなる。</h1>
+      <p>いつもの週末に、ちょっとした発見を。<br>東京の無料スポットを探してみませんか。</p>
+      <a class="hero-link" href="#search">スポットを探す <span>↓</span></a>
+    </section>
+
+    <section class="search-section" id="search">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR PLACE</p><h2>行きたい場所を探す</h2></div>
+        <p class="result-count" id="result-count" aria-live="polite">読み込み中…</p>
+      </div>
+
+      <div class="filters">
+        <label>エリア<select id="ward"><option value="">すべての区</option></select></label>
+        <label>ジャンル<select id="genre"><option value="">すべてのジャンル</option></select></label>
+        <label>料金・公開状況<select id="status"><option value="">すべて</option></select></label>
+        <label class="keyword">キーワード<input id="keyword" type="search" placeholder="施設名・住所など"></label>
+        <button id="reset" class="reset-button" type="button">条件をリセット</button>
+      </div>
+
+      <div class="view-switch">
+        <button class="view-button active" data-view="list" type="button">一覧で見る</button>
+        <button class="view-button" data-view="map" type="button">地図で見る</button>
+      </div>
+
+      <div class="content-grid">
+        <section class="results-panel" id="results-panel" aria-label="検索結果">
+          <div id="cards" class="cards"></div>
+          <p id="empty" class="empty hidden">条件に合う施設が見つかりませんでした。検索条件を変更してください。</p>
+        </section>
+        <section class="map-panel" id="map-panel" aria-label="施設の地図">
+          <div id="map"></div>
+          <p class="map-note" id="map-note">地図上のピンを選ぶと施設情報を確認できます。</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">ABOUT</p>
+      <h2>週末に、余白をつくる。</h2>
+      <p>週末の余白は、無料で楽しめる場所や、身近な街の魅力を見つけるための小さなガイドです。掲載情報は変更されることがあります。お出かけ前に必ず各施設の公式情報をご確認ください。</p>
+    </section>
+  </main>
+
+  <footer><strong>週末の余白</strong><span>WEEKEND YOHaku</span><small>掲載情報は訪問前に公式サイトでご確認ください。</small></footer>
+
+  <dialog id="detail-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="閉じる">×</button>
+    <div id="detail-content"></div>
+  </dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
