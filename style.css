@@ -116,3 +116,31 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit}
 .detail-dialog{max-height:88vh;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;}
 #detail-content .feedback-box{display:block;margin:28px 0 4px;padding:20px;background:#f1f7fa;border:1px solid #cbdde7;border-radius:16px;}
 #detail-content .feedback-box::before{content:"施設情報の下にあります ↓";display:block;margin-bottom:10px;color:#4d86b3;font-size:12px;font-weight:700;}
+
+/* v10: keep facility feedback visually secondary to the main facility information */
+#detail-content .feedback-box{
+  margin:18px 0 2px;
+  padding:13px 15px;
+  border-radius:12px;
+  background:#f8fafb;
+  border-color:#dce5ea;
+}
+#detail-content .feedback-box::before{content:none;}
+#detail-content .feedback-box .eyebrow,
+#detail-content .feedback-box .feedback-eyebrow{font-size:.68rem;letter-spacing:.12em;margin:0 0 5px;}
+#detail-content .feedback-box h3{font-size:1rem;line-height:1.5;margin:0 0 4px;}
+#detail-content .feedback-box .feedback-intro{font-size:.8rem;margin:0 0 10px;}
+#detail-content .feedback-box .feedback-actions{gap:8px;}
+#detail-content .feedback-box .feedback-button{
+  min-width:0;
+  padding:9px 12px;
+  border-radius:9px;
+  font-size:.86rem;
+  flex:0 1 auto;
+}
+#detail-content .feedback-box .feedback-message{font-size:.78rem;margin:5px 0 0;min-height:1rem;}
+@media(max-width:600px){
+  #detail-content .feedback-box{padding:11px 12px;margin-top:15px;}
+  #detail-content .feedback-box .feedback-actions{flex-direction:row;}
+  #detail-content .feedback-box .feedback-button{width:auto;flex:1;padding:9px 7px;font-size:.8rem;}
+}
