@@ -89,3 +89,24 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit}
 .page-button:disabled{opacity:.35;cursor:not-allowed}
 .page-status{font-size:.92rem;color:#536575;font-weight:600;font-variant-numeric:tabular-nums}
 @media(max-width:520px){.pagination{gap:10px}.page-button{padding:10px 14px}.page-status{font-size:.82rem}}
+
+/* Feedback */
+.feedback-box{margin:2.5rem 0 1rem;padding:1.5rem;border:1px solid #e6dccb;border-radius:18px;background:#f7f5ef}
+.feedback-box h3{margin:.25rem 0 .5rem;color:#153b5b;font-family:'Noto Serif JP',serif;font-size:1.2rem}
+.feedback-intro{margin:0 0 1rem;color:#5d6870;font-size:.92rem}
+.feedback-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.feedback-button{flex:1;min-width:180px;border:1px solid #cbd7df;border-radius:12px;padding:.85rem 1rem;background:#fff;color:#153b5b;font:inherit;font-weight:700;cursor:pointer}
+.feedback-button:hover{border-color:#4d86b3;background:#f5f9fc}
+.feedback-button span{margin-right:.35rem}
+.feedback-improve{border-color:#e6c6a9}
+.feedback-form{margin-top:1rem;padding-top:1rem;border-top:1px solid #e6dccb}
+.feedback-form[hidden]{display:none}
+.feedback-form label{display:block;margin:.75rem 0;color:#153b5b;font-weight:600}
+.feedback-form select,.feedback-form textarea{display:block;width:100%;margin-top:.4rem;padding:.75rem;border:1px solid #cbd2d8;border-radius:9px;background:#fff;color:#263746;font:inherit}
+.feedback-form-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.8rem}
+.feedback-form-actions button{border:1px solid #cbd7df;border-radius:9px;padding:.65rem 1rem;background:#fff;color:#153b5b;font:inherit;cursor:pointer}
+.feedback-form-actions .feedback-submit{border-color:#153b5b;background:#153b5b;color:#fff}
+.feedback-button:disabled,.feedback-form button:disabled{opacity:.55;cursor:wait}
+.feedback-message{min-height:1.4em;margin:.8rem 0 0;color:#315d48;font-size:.9rem}
+.feedback-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+@media(max-width:600px){.feedback-box{padding:1.1rem}.feedback-actions{flex-direction:column}.feedback-button{width:100%}}
