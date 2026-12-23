@@ -41,3 +41,10 @@
 - 交通きっぷ比較・個別ガイド、日本橋の文化散歩、雨の日のお出かけ、予算計画の記事を追加。
 - 記事本文は独自執筆。施設・交通情報は公式情報を参照し、各記事末尾に参照リンクを掲載。
 - 料金等の変動情報は記事内に確認日を明記し、公開後も定期的な更新が必要。
+
+
+## v15 update
+- Unified journal categories into five pillars.
+- Replaced emoji covers with original locally stored illustrations and a CC0 Wikimedia Commons photo for the Currency Museum story.
+- Added article hero images, inline images, image credits, key points and table of contents.
+- Images generated for this site are labeled as illustrations, not documentary photographs.

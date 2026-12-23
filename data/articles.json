@@ -2,14 +2,17 @@
   {
     "slug": "tokyo-free-museums-first-guide",
     "title": "東京の無料ミュージアム入門｜0円で知的好奇心を満たす",
-    "category": "無料スポット",
+    "category": "無料スポット・文化施設",
     "date": "2026-12-23",
     "description": "入館無料の博物館・資料館を、テーマから選ぶコツと訪問前の確認ポイントを紹介。",
     "published": true,
     "sections": [
       {
         "heading": "無料だからこそ、気軽に寄り道できる",
-        "body": "博物館や資料館は、特別な予定を立てて一日がかりで訪れる場所と思われがちです。でも、入館無料の施設なら、散歩や買い物の途中に少し立ち寄る楽しみ方もできます。展示をすべて見ようとせず、気になったテーマをひとつ見つけるだけでも、いつもの街が少し違って見えてきます。"
+        "body": "博物館や資料館は、特別な予定を立てて一日がかりで訪れる場所と思われがちです。でも、入館無料の施設なら、散歩や買い物の途中に少し立ち寄る楽しみ方もできます。展示をすべて見ようとせず、気になったテーマをひとつ見つけるだけでも、いつもの街が少し違って見えてきます。",
+        "image": "assets/images/free-spots-illustration.webp",
+        "imageAlt": "無料スポット・文化施設のイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "テーマから選ぶと、行き先が決めやすい",
@@ -41,19 +44,31 @@
         "label": "黒田記念館｜利用案内",
         "url": "https://www.tobunken.go.jp/kuroda/index.html"
       }
+    ],
+    "thumbnail": "assets/images/free-spots-illustration.webp",
+    "thumbnailAlt": "無料スポット・文化施設を表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "入館無料の博物館・資料館を、テーマから選ぶコツと訪問前の確認ポイントを紹介。",
+    "keyPoints": [
+      "無料だからこそ、気軽に寄り道できる",
+      "テーマから選ぶと、行き先が決めやすい",
+      "無料の範囲と開館日を確認する"
     ]
   },
   {
     "slug": "ariake-water-infrastructure-walk",
-    "title": "有明で水のしくみを探検｜無料の水ミュージアム2館",
-    "category": "街歩き・文化",
+    "title": "有明の無料ミュージアム2館｜水道と下水道をめぐる",
+    "category": "街歩き・日帰り旅行",
     "date": "2026-12-23",
     "description": "水道と下水道の役割を楽しく学べる、東京都水の科学館・虹の下水道館の寄り道案内。",
     "published": true,
     "sections": [
       {
         "heading": "毎日使う水のこと、どれくらい知っていますか？",
-        "body": "蛇口をひねれば水が出て、使った水は排水口へ流れていく。あたりまえのような日常の裏側には、水を届ける仕組みと、使った水をきれいにして自然へ戻す仕組みがあります。有明エリアには、その両方をテーマにした無料の施設があります。"
+        "body": "蛇口をひねれば水が出て、使った水は排水口へ流れていく。あたりまえのような日常の裏側には、水を届ける仕組みと、使った水をきれいにして自然へ戻す仕組みがあります。有明エリアには、その両方をテーマにした無料の施設があります。",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tokyo_Water_Science_Museum_%2849017%29.jpg",
+        "imageAlt": "東京都水の科学館の館内展示",
+        "imageCredit": "写真：Syced / Wikimedia Commons（CC0 1.0）。出典：https://commons.wikimedia.org/wiki/File:Tokyo_Water_Science_Museum_(49017).jpg"
       },
       {
         "heading": "東京都水の科学館で、水道の旅をたどる",
@@ -85,19 +100,32 @@
         "label": "東京都虹の下水道館｜利用案内",
         "url": "https://www.nijinogesuidoukan.jp/"
       }
-    ]
+    ],
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tokyo_Water_Science_Museum_%2849017%29.jpg",
+    "thumbnailAlt": "東京都水の科学館の館内展示",
+    "thumbnailCredit": "写真：Syced / Wikimedia Commons（CC0 1.0）",
+    "summary": "水道と下水道の役割を楽しく学べる、東京都水の科学館・虹の下水道館の寄り道案内。",
+    "keyPoints": [
+      "毎日使う水のこと、どれくらい知っていますか？",
+      "東京都水の科学館で、水道の旅をたどる",
+      "東京都虹の下水道館で、使った水のその先へ"
+    ],
+    "thumbnailSource": "https://commons.wikimedia.org/wiki/File:Tokyo_Water_Science_Museum_(49017).jpg"
   },
   {
     "slug": "ueno-kuroda-memorial-hall",
-    "title": "上野で無料アート散歩｜黒田記念館の楽しみ方",
-    "category": "美術・文化",
+    "title": "上野で無料アート散歩｜黒田記念館へ",
+    "category": "無料スポット・文化施設",
     "date": "2026-12-23",
     "description": "上野公園で気軽に立ち寄れる黒田記念館。観覧前に知っておきたい見どころと利用案内。",
     "published": true,
     "sections": [
       {
         "heading": "上野公園で、美術にふれる時間を",
-        "body": "上野公園には大きな美術館や博物館が集まっています。その一角にある黒田記念館は、洋画家・黒田清輝を顕彰する施設です。公園散策の途中に立ち寄りやすく、観覧無料で作品に触れられる場所として覚えておきたいスポットです。"
+        "body": "上野公園には大きな美術館や博物館が集まっています。その一角にある黒田記念館は、洋画家・黒田清輝を顕彰する施設です。公園散策の途中に立ち寄りやすく、観覧無料で作品に触れられる場所として覚えておきたいスポットです。",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kuroda_Memorial_Hall_01.jpg",
+        "imageAlt": "上野の黒田記念館の外観",
+        "imageCredit": "写真：Higa4 / Wikimedia Commons（CC0 1.0）。出典：https://commons.wikimedia.org/wiki/File:Kuroda_Memorial_Hall_01.jpg"
       },
       {
         "heading": "黒田清輝の歩みを伝える記念館",
@@ -125,19 +153,32 @@
         "label": "東京国立博物館｜黒田記念館フロアマップ・利用案内",
         "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=120&lang=ja"
       }
-    ]
+    ],
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kuroda_Memorial_Hall_01.jpg",
+    "thumbnailAlt": "上野の黒田記念館の外観",
+    "thumbnailCredit": "写真：Higa4 / Wikimedia Commons（CC0 1.0）",
+    "summary": "上野公園で気軽に立ち寄れる黒田記念館。観覧前に知っておきたい見どころと利用案内。",
+    "keyPoints": [
+      "上野公園で、美術にふれる時間を",
+      "黒田清輝の歩みを伝える記念館",
+      "訪問前に知っておきたいこと"
+    ],
+    "thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kuroda_Memorial_Hall_01.jpg"
   },
   {
     "slug": "tokyo-day-pass-how-to-choose",
-    "title": "東京の1日乗車券、どれが得？3つのきっぷを比較",
-    "category": "お得なチケット・交通情報",
+    "title": "東京の1日乗車券、どれが得？3種類を比較",
+    "category": "お得なチケット・交通",
     "date": "2026-12-23",
     "description": "都区内パス・東京フリーきっぷ・休日おでかけパス。行き先と交通手段から選び方を整理。",
     "published": true,
     "sections": [
       {
         "heading": "最初に決めるのは「どの交通機関に乗るか」",
-        "body": "フリーきっぷは、値段だけで選ぶと使いにくいことがあります。まず、行きたい場所を地図に置き、JRだけで回れるのか、地下鉄や都営バスも使うのか、東京近郊まで移動するのかを確認しましょう。使える路線が旅程に合っていることが、節約の前提です。"
+        "body": "フリーきっぷは、値段だけで選ぶと使いにくいことがあります。まず、行きたい場所を地図に置き、JRだけで回れるのか、地下鉄や都営バスも使うのか、東京近郊まで移動するのかを確認しましょう。使える路線が旅程に合っていることが、節約の前提です。",
+        "image": "assets/images/ticket-illustration.webp",
+        "imageAlt": "お得なチケット・交通のイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "JR中心で23区内を回るなら「都区内パス」",
@@ -173,19 +214,31 @@
         "label": "JR東日本｜休日おでかけパス",
         "url": "https://www.jreast.co.jp/tickets/info.aspx?GoodsCd=2490"
       }
+    ],
+    "thumbnail": "assets/images/ticket-illustration.webp",
+    "thumbnailAlt": "お得なチケット・交通を表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "都区内パス・東京フリーきっぷ・休日おでかけパス。行き先と交通手段から選び方を整理。",
+    "keyPoints": [
+      "最初に決めるのは「どの交通機関に乗るか」",
+      "JR中心で23区内を回るなら「都区内パス」",
+      "地下鉄や都営交通も使うなら「東京フリーきっぷ」"
     ]
   },
   {
     "slug": "tokunai-pass-guide",
     "title": "都区内パスは元が取れる？870円の使いどころ",
-    "category": "お得なチケット・交通情報",
+    "category": "お得なチケット・交通",
     "date": "2026-12-23",
     "description": "JRで東京23区を巡る日に。料金・対象範囲・通常運賃との比べ方を紹介。",
     "published": true,
     "sections": [
       {
         "heading": "JRで何度も途中下車する日に",
-        "body": "都区内パスは、東京23区内のJR線普通・快速列車の普通車自由席が、指定した1日乗り降り自由になるきっぷです。駅ごとに改札を出て街歩きを楽しみたい日や、JRの駅を複数訪ねる日に使いやすい選択肢です。"
+        "body": "都区内パスは、東京23区内のJR線普通・快速列車の普通車自由席が、指定した1日乗り降り自由になるきっぷです。駅ごとに改札を出て街歩きを楽しみたい日や、JRの駅を複数訪ねる日に使いやすい選択肢です。",
+        "image": "assets/images/ticket-illustration.webp",
+        "imageAlt": "お得なチケット・交通のイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "料金と対象範囲",
@@ -213,19 +266,31 @@
         "label": "JR東日本｜おでかけに便利なきっぷ",
         "url": "https://www.jreast.co.jp/tokyo/tickets_otoku/index.html"
       }
+    ],
+    "thumbnail": "assets/images/ticket-illustration.webp",
+    "thumbnailAlt": "お得なチケット・交通を表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "JRで東京23区を巡る日に。料金・対象範囲・通常運賃との比べ方を紹介。",
+    "keyPoints": [
+      "JRで何度も途中下車する日に",
+      "料金と対象範囲",
+      "損得は「乗る回数」ではなく運賃合計で判断"
     ]
   },
   {
     "slug": "holiday-odekake-pass-guide",
-    "title": "休日おでかけパスでどこへ行く？東京近郊の旅ガイド",
-    "category": "お得なチケット・交通情報",
+    "title": "休日おでかけパスでどこへ行く？",
+    "category": "お得なチケット・交通",
     "date": "2026-12-23",
     "description": "東京近郊へ足を延ばす日に知っておきたい対象エリア・料金・利用条件。",
     "published": true,
     "sections": [
       {
         "heading": "都心の外まで足を延ばす休日に",
-        "body": "休日おでかけパスは、東京近郊の対象エリアを1日かけて移動する日に検討したいフリーきっぷです。JR線だけでなく、りんかい線と東京モノレールも対象に含まれるため、行き先によっては移動の選択肢が広がります。"
+        "body": "休日おでかけパスは、東京近郊の対象エリアを1日かけて移動する日に検討したいフリーきっぷです。JR線だけでなく、りんかい線と東京モノレールも対象に含まれるため、行き先によっては移動の選択肢が広がります。",
+        "image": "assets/images/ticket-illustration.webp",
+        "imageAlt": "お得なチケット・交通のイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "料金と利用できる日",
@@ -249,19 +314,31 @@
         "label": "JR東日本｜休日おでかけパス",
         "url": "https://www.jreast.co.jp/tickets/info.aspx?GoodsCd=2490"
       }
+    ],
+    "thumbnail": "assets/images/ticket-illustration.webp",
+    "thumbnailAlt": "お得なチケット・交通を表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "東京近郊へ足を延ばす日に知っておきたい対象エリア・料金・利用条件。",
+    "keyPoints": [
+      "都心の外まで足を延ばす休日に",
+      "料金と利用できる日",
+      "対象路線を確認して旅程を組む"
     ]
   },
   {
     "slug": "tokyo-free-ticket-guide",
-    "title": "地下鉄もJRも乗り放題｜東京フリーきっぷ入門",
-    "category": "お得なチケット・交通情報",
+    "title": "東京フリーきっぷ｜JR・地下鉄・バスを1日乗り放題",
+    "category": "お得なチケット・交通",
     "date": "2026-12-23",
     "description": "JR・東京メトロ・都営交通を組み合わせる日に。対象路線と使い方を整理。",
     "published": true,
     "sections": [
       {
         "heading": "JRだけでは回りにくい東京散歩に",
-        "body": "東京の街歩きでは、JRの駅から地下鉄に乗り換えたり、最後の区間をバスで移動したりすることがあります。複数の交通機関を組み合わせる日には、東京フリーきっぷが候補になります。"
+        "body": "東京の街歩きでは、JRの駅から地下鉄に乗り換えたり、最後の区間をバスで移動したりすることがあります。複数の交通機関を組み合わせる日には、東京フリーきっぷが候補になります。",
+        "image": "assets/images/ticket-illustration.webp",
+        "imageAlt": "お得なチケット・交通のイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "対象路線と料金",
@@ -285,23 +362,38 @@
         "label": "JR東日本｜東京フリーきっぷ",
         "url": "https://www.jreast.co.jp/tickets/info.aspx?GoodsCd=2487"
       }
+    ],
+    "thumbnail": "assets/images/ticket-illustration.webp",
+    "thumbnailAlt": "お得なチケット・交通を表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "JR・東京メトロ・都営交通を組み合わせる日に。対象路線と使い方を整理。",
+    "keyPoints": [
+      "JRだけでは回りにくい東京散歩に",
+      "対象路線と料金",
+      "都区内パスとの違い"
     ]
   },
   {
     "slug": "nihonbashi-currency-museum-walk",
-    "title": "日本橋でお金の歴史をたどる。無料の貨幣博物館から始める街歩き",
-    "category": "街歩き・文化",
+    "title": "日本橋で貨幣博物館へ｜無料で楽しむお金の歴史",
+    "category": "街歩き・日帰り旅行",
     "date": "2026-12-23",
     "description": "日本銀行本店の向かいにある貨幣博物館へ。入館無料の展示と、訪問前に知っておきたいルールを紹介します。",
     "published": true,
     "sections": [
       {
         "heading": "いつものお金を、歴史から見直してみる",
-        "body": "毎日使っている硬貨や紙幣も、時代によって形や役割が変わってきました。日本橋にある貨幣博物館では、日本のお金の歴史を資料や展示を通してたどることができます。買い物の街として知られる日本橋で、経済や暮らしの歴史に目を向ける寄り道です。"
+        "body": "毎日使っている硬貨や紙幣も、時代によって形や役割が変わってきました。日本橋にある貨幣博物館では、日本のお金の歴史を資料や展示を通してたどることができます。買い物の街として知られる日本橋で、経済や暮らしの歴史に目を向ける寄り道です。",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Currency_Museum_of_the_Bank_of_Japan.jpg",
+        "imageAlt": "日本銀行金融研究所 貨幣博物館の入口",
+        "imageCredit": "写真：Syced / Wikimedia Commons（CC0 1.0）。出典：https://commons.wikimedia.org/wiki/File:Currency_Museum_of_the_Bank_of_Japan.jpg"
       },
       {
         "heading": "入館無料、最終入館は16時",
-        "body": "貨幣博物館の公式案内によると、入館料は無料。開館時間は9時30分～16時30分で、最終入館は16時です。休館日は月曜日（祝休日の場合は開館）、年末年始のほか、展示入替などによる臨時休館があります。"
+        "body": "貨幣博物館の公式案内によると、入館料は無料。開館時間は9時30分～16時30分で、最終入館は16時です。休館日は月曜日（祝休日の場合は開館）、年末年始のほか、展示入替などによる臨時休館があります。",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Currency_Museum_of_the_Bank_of_Japan.jpg",
+        "imageAlt": "貨幣博物館の入口の写真",
+        "imageCredit": "写真：Syced / Wikimedia Commons（CC0 1.0）"
       },
       {
         "heading": "入館時の手荷物検査に注意",
@@ -329,11 +421,21 @@
         "label": "貨幣博物館｜開館カレンダー",
         "url": "https://www.imes.boj.or.jp/cm/info/calendar/"
       }
-    ]
+    ],
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Currency_Museum_of_the_Bank_of_Japan.jpg",
+    "thumbnailAlt": "日本銀行金融研究所 貨幣博物館の入口",
+    "thumbnailCredit": "写真：Syced / Wikimedia Commons（CC0 1.0）",
+    "summary": "日本銀行本店の向かいにある貨幣博物館へ。入館無料の展示と、訪問前に知っておきたいルールを紹介します。",
+    "keyPoints": [
+      "いつものお金を、歴史から見直してみる",
+      "入館無料、最終入館は16時",
+      "入館時の手荷物検査に注意"
+    ],
+    "thumbnailSource": "https://commons.wikimedia.org/wiki/File:Currency_Museum_of_the_Bank_of_Japan.jpg"
   },
   {
     "slug": "rainy-day-free-outing-planning",
-    "title": "雨の日もお金をかけずに楽しむ。無料の屋内スポットを探すコツ",
+    "title": "雨の日の東京お出かけ｜無料の屋内スポットを探す",
     "category": "お出かけのコツ",
     "date": "2026-12-23",
     "description": "天気が悪い週末でも、文化施設や資料館を上手に組み合わせれば、落ち着いたお出かけができます。探し方と確認ポイントを紹介。",
@@ -341,7 +443,10 @@
     "sections": [
       {
         "heading": "雨の日は「駅からの距離」と「屋内で過ごせる時間」で選ぶ",
-        "body": "雨の日のお出かけ先は、施設そのものの魅力だけでなく、最寄り駅からの距離や屋内で過ごせる時間も大切です。駅から近い施設をひとつ選び、周辺で無理なく移動できる場所を組み合わせると、傘を差して歩く時間を抑えられます。"
+        "body": "雨の日のお出かけ先は、施設そのものの魅力だけでなく、最寄り駅からの距離や屋内で過ごせる時間も大切です。駅から近い施設をひとつ選び、周辺で無理なく移動できる場所を組み合わせると、傘を差して歩く時間を抑えられます。",
+        "image": "assets/images/tips-illustration.webp",
+        "imageAlt": "お出かけのコツのイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "無料の文化施設・資料館を探す",
@@ -365,11 +470,20 @@
         "label": "文化庁｜著作権制度に関する情報",
         "url": "https://www.bunka.go.jp/seisaku/chosakuken/"
       }
+    ],
+    "thumbnail": "assets/images/tips-illustration.webp",
+    "thumbnailAlt": "お出かけのコツを表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "天気が悪い週末でも、文化施設や資料館を上手に組み合わせれば、落ち着いたお出かけができます。探し方と確認ポイントを紹介。",
+    "keyPoints": [
+      "雨の日は「駅からの距離」と「屋内で過ごせる時間」で選ぶ",
+      "無料の文化施設・資料館を探す",
+      "行く前に確認したい5つのこと"
     ]
   },
   {
     "slug": "smart-weekend-budget-planning",
-    "title": "週末のお出かけ予算を決める。交通費・入館料・食事を無理なく整える方法",
+    "title": "週末のお出かけ予算｜交通費・食事代の決め方",
     "category": "お出かけのコツ",
     "date": "2026-12-23",
     "description": "予算を決めてから行き先を探すと、週末の計画が立てやすくなります。無料施設と交通費を組み合わせる考え方を紹介。",
@@ -377,7 +491,10 @@
     "sections": [
       {
         "heading": "行き先より先に、使える金額を決めてみる",
-        "body": "お出かけの予算は、交通費・入館料・食事や飲み物・買い物などに分けて考えると整理しやすくなります。最初に上限を決めておけば、現地で予定外の出費があっても調整しやすくなります。"
+        "body": "お出かけの予算は、交通費・入館料・食事や飲み物・買い物などに分けて考えると整理しやすくなります。最初に上限を決めておけば、現地で予定外の出費があっても調整しやすくなります。",
+        "image": "assets/images/tips-illustration.webp",
+        "imageAlt": "お出かけのコツのイメージイラスト",
+        "imageCredit": "イメージイラスト：週末の余白（生成AIによるオリジナル素材）"
       },
       {
         "heading": "無料スポットを中心に、ひとつだけ有料の楽しみを足す",
@@ -401,6 +518,15 @@
         "label": "JR東日本｜おトクなきっぷ",
         "url": "https://www.jreast.co.jp/tickets/"
       }
+    ],
+    "thumbnail": "assets/images/tips-illustration.webp",
+    "thumbnailAlt": "お出かけのコツを表現したオリジナルイラスト",
+    "thumbnailCredit": "週末の余白 オリジナルイラスト",
+    "summary": "予算を決めてから行き先を探すと、週末の計画が立てやすくなります。無料施設と交通費を組み合わせる考え方を紹介。",
+    "keyPoints": [
+      "行き先より先に、使える金額を決めてみる",
+      "無料スポットを中心に、ひとつだけ有料の楽しみを足す",
+      "交通費は「一日乗車券ありき」にしない"
     ]
   }
 ]
