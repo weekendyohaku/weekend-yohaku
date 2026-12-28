@@ -14,7 +14,18 @@
     "lng": 139.7225,
     "category": "科学・技術",
     "subgenre": "警察・近代史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-1",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "警視庁公式で入館無料を確認。旧所在地の京橋ではなく現所在地は五反田。",
+    "overview": "品川区にある「ポリスミュージアム（警察博物館）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/welcome/welcome/museum.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "2",
@@ -31,7 +42,18 @@
     "lng": 139.7192,
     "category": "科学・技術",
     "subgenre": "消防・防災史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-2",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京消防庁公式案内で入場無料。",
+    "overview": "新宿区にある「消防博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.tfd.metro.tokyo.lg.jp/hp-hkkan/museum.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "3",
@@ -48,7 +70,18 @@
     "lng": 139.7197,
     "category": "歴史・郷土",
     "subgenre": "統計・社会",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-3",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "総務省統計局公式で観覧無料。庁舎敷地への入構時に身分証等の提示が必要な場合あり。",
+    "overview": "新宿区にある「統計博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.stat.go.jp/museum/index.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "4",
@@ -65,7 +98,18 @@
     "lng": 139.719,
     "category": "産業・暮らし",
     "subgenre": "生活文化・産業",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-4",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "新宿区公式の博物館・美術館案内で入館無料と掲載。訪問前に開館状況を確認。",
+    "overview": "新宿区にある「釣り文化資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "産業・暮らし",
+    "source_urls": [
+      "https://www.city.shinjuku.lg.jp/kanko/file03_00012.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "5",
@@ -82,7 +126,18 @@
     "lng": 139.6848,
     "category": "美術・文化",
     "subgenre": "美術・建築遺産",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-5",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "新宿区公式ページ・案内資料で観覧無料。",
+    "overview": "新宿区にある「佐伯祐三アトリエ記念館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.city.shinjuku.lg.jp/shisetsu/map4-3.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "6",
@@ -99,7 +154,18 @@
     "lng": 139.7022,
     "category": "美術・文化",
     "subgenre": "美術・建築遺産",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-6",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "新宿区公式施設案内。料金は区の施設案内・文化施設案内で確認。",
+    "overview": "新宿区にある「中村彝アトリエ記念館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.city.shinjuku.lg.jp/shisetsu/map4-4.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "7",
@@ -116,7 +182,18 @@
     "lng": 139.7196,
     "category": "美術・文化",
     "subgenre": "大学博物館・美術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-7",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "新宿区公式の博物館案内で入館無料。大学の開館日を要確認。",
+    "overview": "新宿区にある「早稲田大学 會津八一記念博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.waseda.jp/culture/aizu-museum/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "8",
@@ -133,7 +210,18 @@
     "lng": 139.7196,
     "category": "美術・文化",
     "subgenre": "演劇・舞台芸術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-8",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "新宿区公式の博物館案内で入館無料。",
+    "overview": "新宿区にある「早稲田大学 坪内博士記念演劇博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://enpaku.w.waseda.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "9",
@@ -150,7 +238,18 @@
     "lng": 139.7202,
     "category": "美術・文化",
     "subgenre": "音楽・文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-9",
+    "fee_type": "完全無料",
+    "facility_status": "一時休館",
+    "free_conditions": "入館無料。展示フロアは設備改修のため2026-09-28から2027年1月初旬まで休館予定。再開日を確認して掲載。",
+    "overview": "新宿区にある「民音音楽博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://museum.min-on.or.jp/guide/east/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "10",
@@ -167,7 +266,18 @@
     "lng": 139.6474,
     "category": "歴史・郷土",
     "subgenre": "郷土史・民俗",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-10",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "世田谷区公式で入館無料。展示入替・特別展期間の展示範囲に注意。",
+    "overview": "世田谷区にある「世田谷区立郷土資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://setagayadigitalmuseum.jp/kyoudo/access/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "11",
@@ -184,7 +294,18 @@
     "lng": 139.6768,
     "category": "歴史・郷土",
     "subgenre": "平和・近現代史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-11",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "世田谷区公式で入館無料。",
+    "overview": "世田谷区にある「せたがや未来の平和館（世田谷区立平和資料館）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.city.setagaya.lg.jp/02422/9014.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "12",
@@ -201,7 +322,18 @@
     "lng": 139.6681,
     "category": "美術・文化",
     "subgenre": "大学博物館・文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-12",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "世田谷区公式の区内民間文化施設案内に一般公開・入館無料と掲載。公開日を確認。",
+    "overview": "世田谷区にある「昭和女子大学 光葉博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.city.setagaya.lg.jp/02408/30011.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "13",
@@ -218,7 +350,18 @@
     "lng": 139.6352,
     "category": "美術・文化",
     "subgenre": "大学資料館・学術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-13",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "世田谷区公式案内で入館無料。企画展・大学休業日を確認。",
+    "overview": "世田谷区にある「日本大学文理学部資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://chs.nihon-u.ac.jp/campus-life/kyogaku-s/museum/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "14",
@@ -235,7 +378,18 @@
     "lng": 139.6255,
     "category": "自然・環境",
     "subgenre": "農業・食文化・自然史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-14",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "世田谷区公式案内に入館無料と掲載。開館日を確認。",
+    "overview": "世田谷区にある「東京農業大学「食と農」の博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.nodai.ac.jp/syokutonou/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "15",
@@ -252,7 +406,18 @@
     "lng": 139.7065,
     "category": "歴史・郷土",
     "subgenre": "郷土史・考古・民俗",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-15",
+    "fee_type": "完全無料",
+    "facility_status": "一時休館",
+    "free_conditions": "入館無料。ただし照明工事のため2026-11-30から2027-03-31（予定）まで休館と区が告知。再開確認後に掲載。",
+    "overview": "大田区にある「大田区立郷土博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "16",
@@ -269,7 +434,18 @@
     "lng": 139.64314,
     "category": "歴史・郷土",
     "subgenre": "郷土史・民俗・自然",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-16",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "板橋区公式で入館無料。",
+    "overview": "板橋区にある「板橋区立郷土資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/annai/index.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "17",
@@ -286,7 +462,18 @@
     "lng": 139.7203,
     "category": "産業・暮らし",
     "subgenre": "大学博物館・生活文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-17",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "大学公式で企画展・常設展とも無料。入館証を守衛室で受け取る。",
+    "overview": "板橋区にある「東京家政大学博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "産業・暮らし",
+    "source_urls": [
+      "https://tkuhp.tokyo-kasei.ac.jp/academics/museum/exhibition.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "18",
@@ -303,7 +490,18 @@
     "lng": 139.665,
     "category": "歴史・郷土",
     "subgenre": "郷土史・民俗",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-18",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "中野区公式で入館無料。",
+    "overview": "中野区にある「中野区立歴史民俗資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.city.tokyo-nakano.lg.jp/shisetsu/bunka/hole/rekishi.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "19",
@@ -320,7 +518,18 @@
     "lng": 139.708,
     "category": "歴史・郷土",
     "subgenre": "郷土史・民俗",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-19",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "豊島区公式で入館無料。",
+    "overview": "豊島区にある「豊島区立郷土資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "20",
@@ -337,7 +546,18 @@
     "lng": 139.7271,
     "category": "美術・文化",
     "subgenre": "文学・人物史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-20",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "豊島区公式で入館無料。住所・開館カレンダーを訪問前に確認。 住所は豊島区公式案内で確認。",
+    "overview": "豊島区にある「鈴木信太郎記念館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzuki.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "21",
@@ -354,7 +574,18 @@
     "lng": 139.7163,
     "category": "歴史・郷土",
     "subgenre": "近代建築・地域史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-21",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "豊島区公式で入館無料。",
+    "overview": "豊島区にある「雑司が谷旧宣教師館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "建築・まちなみ",
+    "source_urls": [
+      "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyusenkyoshikan/005988.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "22",
@@ -371,7 +602,18 @@
     "lng": 139.6922,
     "category": "自然・環境",
     "subgenre": "自然・コレクション",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-22",
+    "fee_type": "条件付き無料",
+    "facility_status": "未確認",
+    "free_conditions": "豊島区公式で無料。開館日は不定期のため、事前連絡必須。",
+    "overview": "豊島区にある「梟コレクション館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.city.toshima.lg.jp/349/bunka/bunka/bunkazai/1907240953.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "23",
@@ -388,7 +630,18 @@
     "lng": 139.715,
     "category": "自然・環境",
     "subgenre": "自然史・コレクション",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-23",
+    "fee_type": "条件付き無料",
+    "facility_status": "未確認",
+    "free_conditions": "文化庁紹介記事・豊島区案内で無料。開館日や学校行事を事前確認。",
+    "overview": "豊島区にある「豊島ふくろう・みみずく資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.city.toshima.lg.jp/349/bunka/kanko/006337/006351.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "24",
@@ -405,7 +658,18 @@
     "lng": 139.5975,
     "category": "歴史・郷土",
     "subgenre": "文学・地域文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-24",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "練馬区観光ガイドで入館無料と掲載。",
+    "overview": "練馬区にある「石神井公園ふるさと文化館分室」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.nerimakanko.jp/pdf_data/BRI000000002.pdf"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "25",
@@ -422,7 +686,18 @@
     "lng": 139.676,
     "category": "美術・文化",
     "subgenre": "大学資料館・芸術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-25",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "練馬区観光ガイドで入館無料と掲載。大学休業日・展示期間を確認。",
+    "overview": "練馬区にある「日本大学芸術学部 芸術資料館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.nerimakanko.jp/pdf_data/BRI000000002.pdf"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "26",
@@ -439,7 +714,18 @@
     "lng": 139.68,
     "category": "歴史・郷土",
     "subgenre": "民家建築・生活文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-26",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "目黒区公式施設案内で入館無料。住所・公開日を公式ページで確認。 所在地は目黒区公式案内で確認。",
+    "overview": "目黒区にある「目黒区の古民家（旧栗山家主屋）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "建築・まちなみ",
+    "source_urls": [
+      "https://www.city.meguro.tokyo.jp/shisetsu/genre/bunkakouryuu/bijutsu/index.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "27",
@@ -456,7 +742,18 @@
     "lng": 139.799,
     "category": "産業・暮らし",
     "subgenre": "伝統工芸・産業",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-27",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "江東区公式で入場無料。",
+    "overview": "江東区にある「江東区 工匠館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "産業・暮らし",
+    "source_urls": [
+      "https://www.city.koto.lg.jp/103020/shisetsuannai/kokyo/kinenkan/16764.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "28",
@@ -473,7 +770,18 @@
     "lng": 139.817,
     "category": "自然・環境",
     "subgenre": "環境・暮らし・科学",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-28",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "江東区公式施設紹介で入館無料。展示・イベントの実施状況を確認。",
+    "overview": "江東区にある「えこっくる江東」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.city.koto.lg.jp/380291/ekokkuru/main.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "29",
@@ -490,7 +798,18 @@
     "lng": 139.733,
     "category": "自然・環境",
     "subgenre": "河川・治水・地域史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "29-amoa",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "公式サイトで入館無料。施設名の「荒川」は河川名で、所在地は北区。",
+    "overview": "北区にある「荒川知水資料館 amoA」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.ara-amoa.com/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "30",
@@ -507,7 +826,18 @@
     "lng": 139.76,
     "category": "科学・技術",
     "subgenre": "水道史・技術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-30",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京都水道局公式で入館無料。",
+    "overview": "文京区にある「東京都水道歴史館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.suidorekishi.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "31",
@@ -524,7 +854,18 @@
     "lng": 139.79,
     "category": "科学・技術",
     "subgenre": "科学・水環境",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-31",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京都水道局資料・公式案内で入館無料。",
+    "overview": "江東区にある「東京都水の科学館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.mizunokagaku.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "32",
@@ -541,7 +882,18 @@
     "lng": 139.79,
     "category": "科学・技術",
     "subgenre": "下水道・環境・体験",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-32",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京都下水道局公式で入館無料。",
+    "overview": "江東区にある「東京都虹の下水道館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.gesui.metro.tokyo.lg.jp/ja/pr/kengaku/guide"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "33",
@@ -558,7 +910,18 @@
     "lng": 139.796,
     "category": "科学・技術",
     "subgenre": "近代化遺産・土木",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-33",
+    "fee_type": "条件付き無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京都下水道局公式で無料見学を案内。通常の自由入館ではなく予約見学。",
+    "overview": "荒川区にある「旧三河島汚水処分場喞筒場施設」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.gesui.metro.tokyo.lg.jp/ja/pr/kengaku/guide"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "34",
@@ -575,7 +938,18 @@
     "lng": 139.752,
     "category": "歴史・郷土",
     "subgenre": "公文書・日本史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-34",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "公式案内で展示見学無料。展示開催状況を確認。",
+    "overview": "千代田区にある「国立公文書館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "公共施設・見学",
+    "source_urls": [
+      "https://www.archives.go.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "35",
@@ -592,7 +966,18 @@
     "lng": 139.773,
     "category": "歴史・郷土",
     "subgenre": "貨幣・経済史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-35",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "日本銀行金融研究所公式で入館無料。",
+    "overview": "中央区にある「貨幣博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.imes.boj.or.jp/cm/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "36",
@@ -609,7 +994,18 @@
     "lng": 139.76,
     "category": "美術・文化",
     "subgenre": "広告・デザイン・社会史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-36",
+    "fee_type": "期間限定無料",
+    "facility_status": "未確認",
+    "free_conditions": "入場無料。移転に伴い2027-06-30閉館予定、ライブラリーは2027-03-31閉室予定。",
+    "overview": "港区にある「アドミュージアム東京」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.admt.jp/guide/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "37",
@@ -626,7 +1022,18 @@
     "lng": 139.765,
     "category": "科学・技術",
     "subgenre": "自然史・学術・デザイン",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-37",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京大学総合研究博物館公式で入館無料。",
+    "overview": "千代田区にある「インターメディアテク」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.intermediatheque.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "38",
@@ -643,7 +1050,18 @@
     "lng": 139.749,
     "category": "歴史・郷土",
     "subgenre": "近現代史・国際関係",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-38",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "内閣官房の展示館。入館無料。開館日・時間は公式案内で確認。",
+    "overview": "千代田区にある「領土・主権展示館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "公共施設・見学",
+    "source_urls": [
+      "https://www.cas.go.jp/jp/ryodo/tenjikan/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "39",
@@ -660,7 +1078,18 @@
     "lng": 139.695,
     "category": "歴史・郷土",
     "subgenre": "戦後史・平和",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-39",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "施設公式案内で入館無料。",
+    "overview": "新宿区にある「帰還者たちの記憶ミュージアム（平和祈念展示資料館）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "公共施設・見学",
+    "source_urls": [
+      "https://www.heiwakinen.go.jp/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "40",
@@ -677,7 +1106,18 @@
     "lng": 139.797,
     "category": "歴史・郷土",
     "subgenre": "震災・戦災・近代史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-40",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "運営団体公式で入館無料。",
+    "overview": "墨田区にある「東京都復興記念館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://tokyoireikyoukai.or.jp/museum/riyou.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "41",
@@ -694,7 +1134,18 @@
     "lng": 139.748,
     "category": "美術・文化",
     "subgenre": "放送・メディア史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "41-nhk",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "NHKの公式イベント案内等で入場自由・無料。開館カレンダー確認。",
+    "overview": "港区にある「NHK放送博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.nhk.or.jp/museum/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "42",
@@ -711,7 +1162,18 @@
     "lng": 139.761,
     "category": "歴史・郷土",
     "subgenre": "大学博物館・考古・刑事史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-42",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "大学公式の博物館案内を確認。一般公開日・開館時間は公式カレンダーを確認。",
+    "overview": "千代田区にある「明治大学博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://www.meiji.ac.jp/museum/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "43",
@@ -728,7 +1190,18 @@
     "lng": 139.762,
     "category": "科学・技術",
     "subgenre": "大学博物館・自然史・学術",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-43",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京大学公式で入館無料。開館日カレンダーを確認。",
+    "overview": "文京区にある「東京大学総合研究博物館（本郷本館）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "科学・技術",
+    "source_urls": [
+      "https://www.um.u-tokyo.ac.jp/info/date"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "44",
@@ -745,7 +1218,18 @@
     "lng": 139.741,
     "category": "歴史・郷土",
     "subgenre": "大学史・近代史",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-44",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "展示館公式で入場無料。開館カレンダーを確認。",
+    "overview": "港区にある「福澤諭吉記念 慶應義塾史展示館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "歴史・郷土",
+    "source_urls": [
+      "https://history.keio.ac.jp/?page_id=220"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "45",
@@ -762,7 +1246,18 @@
     "lng": 139.793,
     "category": "産業・暮らし",
     "subgenre": "相撲・スポーツ文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-45",
+    "fee_type": "条件付き無料",
+    "facility_status": "未確認",
+    "free_conditions": "日本相撲協会公式で無料。ただし東京本場所開催期間は大相撲観覧券が必要。",
+    "overview": "墨田区にある「相撲博物館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "産業・暮らし",
+    "source_urls": [
+      "https://www.sumo.or.jp/KokugikanSumoMuseum/overview/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "46",
@@ -779,7 +1274,18 @@
     "lng": 139.774,
     "category": "美術・文化",
     "subgenre": "美術・近代日本画",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-46",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "文化財研究所公式で観覧無料。予約不要。",
+    "overview": "台東区にある「黒田記念館」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://www.tobunken.go.jp/kuroda/index.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "47",
@@ -796,7 +1302,18 @@
     "lng": 139.774,
     "category": "歴史・郷土",
     "subgenre": "商家建築・生活文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-47",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "東京都交通局の沿線ガイドで入場無料。公開日を確認。",
+    "overview": "台東区にある「下町風俗資料館付設展示場（旧吉田屋酒店）」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "建築・まちなみ",
+    "source_urls": [
+      "https://www.kotsu.metro.tokyo.jp/sp/newsevent/pickup/2101/jp.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "48",
@@ -813,7 +1330,18 @@
     "lng": 139.729,
     "category": "産業・暮らし",
     "subgenre": "国際協力・社会・文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "48-jica",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "JICA公式で入場無料。訪問プログラムは要予約の場合あり。",
+    "overview": "新宿区にある「JICA地球ひろば 体験ゾーン」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "産業・暮らし",
+    "source_urls": [
+      "https://www.jica.go.jp/domestic/hiroba/about/experience/index.html"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "49",
@@ -830,7 +1358,18 @@
     "lng": 139.746,
     "category": "自然・環境",
     "subgenre": "海洋・自然史・科学",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-49",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "大学公式で入場無料。19名以下は原則予約不要、団体は予約。",
+    "overview": "港区にある「東京海洋大学 マリンサイエンスミュージアム」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "自然・環境",
+    "source_urls": [
+      "https://www.s.kaiyodai.ac.jp/msm/"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   },
   {
     "id": "50",
@@ -847,6 +1386,17 @@
     "lng": 139.606,
     "category": "美術・文化",
     "subgenre": "アニメ・映像文化",
-    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。"
+    "coordinate_note": "概略位置。公開前に施設公式アクセスマップと照合してください。",
+    "slug": "spot-50",
+    "fee_type": "完全無料",
+    "facility_status": "未確認",
+    "free_conditions": "公式FAQでシアター上映を含め無料。ワークショップ等は材料費がかかる場合あり。",
+    "overview": "杉並区にある「東京工芸大学 杉並アニメーションミュージアム」の掲載情報です。所在地や公開情報へのリンクをまとめています。",
+    "genre": "美術・文化",
+    "source_urls": [
+      "https://sam.or.jp/faq"
+    ],
+    "coordinate_status": "概略位置・要照合",
+    "info_review_status": "既存記録を引継ぎ・再確認未了"
   }
 ]
